@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Snow King's Siege · Frostbyte Arcade</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="bar"><div class="brand"><span class="flake">❄</span> FROSTBYTE <b>ARCADE</b></div><button id="sound" aria-label="Toggle sound"><span id="soundIcon">◖))</span> <span id="soundText">SOUND ON</span></button></div></header>
+<main><section class="heading"><div><div class="eyebrow"><i></i> SNOWBALL BATTLE</div><h1>SNOW KING'S <em>SIEGE</em></h1><p id="tagline">Clear the neighborhood of evil snowmen.</p></div><div class="level"><span>LEVEL <strong id="levelNo">01</strong></span><b id="levelName">Frostwood Lane</b></div></section>
+<div id="shell"><div id="arena" tabindex="0" aria-label="Snow King's Siege game arena">
+<div class="hud left"><div><small>HEALTH</small><div id="hearts"></div></div><div><small>SNOWBALLS</small><div id="ammo"></div></div></div>
+<div class="hud goal"><span class="snowicon">⛄</span><div><small>SNOWMEN</small><strong id="count">0 / 5</strong></div><div class="time"><small>TIME</small><strong id="timer">0:00</strong></div></div>
+<div class="hud wind" id="wind" hidden><small>WIND</small><strong id="windDir">·</strong></div><div id="cross"></div><div id="power" hidden><i id="powerFill"></i></div><div id="notice" role="status"></div><div class="view" id="view">◉ &nbsp; THIRD PERSON</div>
+<div class="arenaBtns"><button id="pause" title="Pause (Esc)" aria-label="Pause game">Ⅱ</button><button id="full" title="Fullscreen" aria-label="Toggle fullscreen">⛶</button></div>
+<div id="overlay" hidden><div class="dialog"><small>FROSTBYTE ARCADE</small><h2 id="message"></h2><div id="stars" hidden></div><p id="detail"></p><button id="resume">Resume game</button><button id="restart">Restart level</button><button id="menu">Main menu</button></div></div>
+<div id="title" hidden><div class="dialog titleBox"><small>FROSTBYTE ARCADE</small><h2>SNOW KING'S SIEGE</h2><p id="titleTag"></p><div class="cards" id="levelCards"></div><div class="opt"><small>HITS YOU CAN TAKE</small><div class="seg" id="hitOpts"></div></div><button id="playBtn">Play</button><p class="hint">Press ENTER to start</p><button id="resetBtn" class="linkBtn">Reset progress</button></div></div>
+</div></div>
+<section class="controls"><div class="controlTitle"><span>✥</span> CONTROLS</div><div><kbd>W A S D</kbd> Move</div><div><kbd>← →</kbd> Turn</div><div><kbd>CTRL</kbd> / <kbd>CLICK</kbd> Hold to throw farther</div><div><kbd>SPACE</kbd> Duck / Reload</div><div><kbd>ENTER</kbd> Aim + show arc</div></section>
+<div class="touch"><button data-key="KeyA">◀</button><button data-key="KeyW">▲</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button><button data-key="Space">Pack</button><button data-key="Enter">Aim</button></div>
+<footer><span><i></i> <span id="state">GAME READY</span></span><span>FROSTBYTE ARCADE <b>✳</b> WINTER SERIES</span></footer></main>
+<script src="three.min.js"></script><script src="game.js"></script></body></html>
